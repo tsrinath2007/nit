@@ -7,6 +7,7 @@ import ComparisonModal from './components/ComparisonModal';
 import { hospitals, procedures } from './data/mockData';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Stethoscope, AlertCircle, ArrowRight, Heart } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   const [searchParams, setSearchParams] = useState({ query: '', location: '' });
@@ -185,6 +186,7 @@ function App() {
           Estimates provided are base ranges and exclude comprehensive travel unless specified.
         </p>
       </footer>
+      <Analytics />
     </>
   );
 }
